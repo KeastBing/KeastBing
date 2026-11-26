@@ -1,9 +1,5 @@
 <div align="center">
-
-<img src="./banner.svg" width="100%" alt="Harshith Mardithaya. Curious by default. I finish what I start." />
-
-<br><br>
-
+  
 I get curious about anything new, and the best way I know to understand it is to get into it.<br>
 When I take something on, I finish it, however hard it gets.
 
